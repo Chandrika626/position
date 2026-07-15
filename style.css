@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    
+    background-image: url("benjamin-lehman-89Bwo0CM2Fk-unsplash.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+.quote{
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 55%;
+    text-align: center;
+    color: rgb(234, 239, 239);
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 8px 8px 15px rgb(250, 247, 247);
+
+}
+
+.container{
+    width:100%;
+    height:100vh;
+    position:relative;
+}
+
+.box-square,
+.box-middle{
+    width:300px;
+    height:200px;
+    border:1px solid black;
+    position:absolute;
+    overflow:hidden;
+    background:white;
+    box-shadow: 8px 8px 15px black;
+}
+
+.box-square img,
+.box-middle img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.top-left{
+    top:40px;
+    left:40px;
+}
+
+.top-right{
+    top:40px;
+    right:40px;
+}
+
+.box-middle{
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.bottom-left{
+    bottom:40px;
+    left:40px;
+}
+
+.bottom-right{
+    bottom:40px;
+    right:40px;
+}
